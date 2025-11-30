@@ -1,0 +1,80 @@
+:root {
+  /* Calm & Aesthetic Color Palette */
+  --color-bg-focus: #d4e2d4;
+  /* Soft Sage */
+  --color-bg-short-break: #f0e6d2;
+  /* Muted Clay/Beige */
+  --color-bg-long-break: #dbe4eb;
+  /* Soft Blue-Grey */
+
+  --color-text-primary: #2c3e50;
+  /* Charcoal */
+  --color-text-secondary: #546e7a;
+  /* Muted Blue-Grey */
+
+  --color-accent: #78909c;
+  --color-white: #ffffff;
+  --color-glass: rgba(255, 255, 255, 0.4);
+  --color-glass-border: rgba(255, 255, 255, 0.6);
+
+  --shadow-soft: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+
+  --font-main: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--color-bg-focus);
+  background-image: url('https://images.unsplash.com/photo-1518057270404-54746f34567e?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: var(--color-text-primary);
+  transition: background-image 0.6s ease-in-out;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glassmorphism Card */
+.glass-card {
+  background: var(--color-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 24px;
+  border: 1px solid var(--color-glass-border);
+  box-shadow: var(--shadow-soft);
+  padding: 2rem;
+  width: 90%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+/* Utility for mode-based background */
+body.mode-focus {
+  background-color: var(--color-bg-focus);
+}
+
+body.mode-short-break {
+  background-color: var(--color-bg-short-break);
+}
+
+body.mode-long-break {
+  background-color: var(--color-bg-long-break);
+}
